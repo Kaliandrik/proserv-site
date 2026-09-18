@@ -12,7 +12,7 @@ interface FooterProps {
   onOpenPrivacy: () => void;
 }
 
-const WHATSAPP_PHONE = '5588997124642';
+const WHATSAPP_PHONE = '558897230321';
 
 const createWaLink = (message: string) => {
   return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
@@ -159,7 +159,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenTerms, onOpenPrivacy }) =>
                   target="_blank" 
                   rel="noreferrer"
                 >
-                  WhatsApp: (88) 99712-4642
+                  WhatsApp: (88) 9723-0321
                 </a>
               </li>
               <li>

@@ -60,7 +60,7 @@ const servicesData: ServiceItem[] = [
   },
 ];
 
-const WHATSAPP_PHONE = '5588997124642';
+const WHATSAPP_PHONE = '558897230321';
 
 export const Services: React.FC = () => {
   return (
